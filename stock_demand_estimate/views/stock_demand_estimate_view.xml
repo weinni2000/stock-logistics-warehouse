@@ -83,6 +83,7 @@
         <field name="arch" type="xml">
             <search string="Search Stock Demand Estimates">
                 <field name="product_id" />
+                <!--
                 <field name="location_id" />
                 <filter
                     string="All (Active/Inactive)"
@@ -121,6 +122,7 @@
                         context="{'group_by':'date_from'}"
                     />
                 </group>
+                -->
             </search>
         </field>
     </record>
